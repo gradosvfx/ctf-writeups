@@ -67,8 +67,6 @@ Cuerpo de la petición de consulta:
 
 ![Burp HTTP history con las peticiones de la ventanilla](img/01-burp-http-history.png)
 
-> ⚠️ *Antes de publicar, tapa el valor de la cookie de sesión en tus capturas de Burp.*
-
 ### 2.2. La notación del almacén (pergamino V-06)
 
 Pidiendo por la ventanilla la *Norma de catalogación* (V-06), se descubre la "notación"
